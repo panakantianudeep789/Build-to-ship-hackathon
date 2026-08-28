@@ -1,0 +1,18 @@
+================================================================================
+UNIQUE IDENTIFICATION AUTHORITY OF INDIA (UIDAI)
+GOVERNMENT OF INDIA - AADHAAR CARD PROOF
+================================================================================
+
+Name: Rahul Kumar
+Date of Birth: 12/08/1995
+Gender: Male
+Aadhaar Number: XXXX XXXX 4821
+
+RESIDENTIAL ADDRESS:
+Flat 402, Green Glen Layout,
+Hitec City, Kondapur,
+Hyderabad, Telangana - 500081
+
+Issuer: UIDAI Govt of India
+Proof Type: Government Resident Address Proof
+================================================================================

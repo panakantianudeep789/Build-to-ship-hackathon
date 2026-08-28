@@ -1,0 +1,36 @@
+================================================================================
+ABC TECHNOLOGIES PRIVATE LIMITED
+Cyber Towers, Hitec City, Hyderabad, Telangana - 500081
+PAYSLIP FOR THE MONTH OF AUGUST 2026
+================================================================================
+
+Employee ID: EMP-9402
+Employee Name: Rahul Kumar
+Designation: Senior Systems Architect
+Department: Engineering Architecture
+Bank Account: HDFC Bank (xxxx xxxx 9412)
+PF Number: HY/HYD/0049281/000/0942
+
+--------------------------------------------------------------------------------
+EARNINGS                                 AMOUNT (INR)
+--------------------------------------------------------------------------------
+Basic Salary                             ₹ 55,000.00
+House Rent Allowance (HRA)               ₹ 25,000.00
+Special Allowance                        ₹ 15,000.00
+--------------------------------------------------------------------------------
+GROSS SALARY:                            ₹ 95,000.00
+
+--------------------------------------------------------------------------------
+DEDUCTIONS                               AMOUNT (INR)
+--------------------------------------------------------------------------------
+Provident Fund (PF)                      ₹  6,000.00
+Professional Tax                         ₹    200.00
+Income Tax (TDS)                         ₹  3,800.00
+--------------------------------------------------------------------------------
+TOTAL DEDUCTIONS:                        ₹ 10,000.00
+
+--------------------------------------------------------------------------------
+NET PAYABLE SALARY:                      ₹ 85,000.00
+(Rupees Eighty Five Thousand Only)
+================================================================================
+This is a computer-generated salary slip and does not require a physical signature.

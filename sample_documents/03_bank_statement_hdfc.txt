@@ -1,0 +1,22 @@
+================================================================================
+HDFC BANK LIMITED
+ACCOUNT STATEMENT (SUMMARY)
+================================================================================
+
+Account Holder Name: Rahul Kumar
+Account Number: XXXX XXXX 9412
+Branch: Hitec City Branch, Hyderabad
+Statement Period: 01-May-2026 to 25-Aug-2026
+
+--------------------------------------------------------------------------------
+DATE        TRANSACTION DETAILS                      DEBIT (INR)    CREDIT (INR)
+--------------------------------------------------------------------------------
+01-05-2026  ACH CR - ABC TECHNOLOGIES PAYROLL                     ₹ 84,500.00
+05-05-2026  UPI / Rent Payment / Green Glen Layout   ₹ 22,000.00
+01-06-2026  ACH CR - ABC TECHNOLOGIES PAYROLL                     ₹ 84,500.00
+02-07-2026  ACH CR - ABC TECHNOLOGIES PAYROLL                     ₹ 84,500.00
+01-08-2026  ACH CR - ABC TECHNOLOGIES PAYROLL                     ₹ 84,500.00
+--------------------------------------------------------------------------------
+AVERAGE MONTHLY SALARY CREDIT: ₹ 84,500.00
+CLOSING BALANCE AS OF 25-AUG-2026: ₹ 3,42,180.00
+================================================================================

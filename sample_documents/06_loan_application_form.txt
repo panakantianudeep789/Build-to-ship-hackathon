@@ -1,0 +1,29 @@
+================================================================================
+HOME REFINANCING LOAN APPLICATION FORM
+CASE REFERENCE: DS-1042
+================================================================================
+
+APPLICANT DETAILS:
+Full Name: Rahul Kumar
+Date of Birth: 12-Aug-1995
+Mobile: +91 98765 43210
+
+FINANCIAL & EMPLOYMENT CLAIMS:
+Declared Gross Monthly Income: ₹ 1,85,000.00 / month
+Employer Name: ABC Tech Solutions
+Designation: Lead Architect
+Stated Employer Tenure: 4.5 Years
+
+RESIDENTIAL ADDRESS:
+Plot 18, Street 4, West Marredpally,
+Secunderabad, Telangana - 500003
+
+LOAN REQUEST DETAILS:
+Loan Amount Requested: ₹ 45,000,000.00 (INR Forty-Five Lakhs)
+Loan Purpose: Home Refinancing & Renovation
+
+DECLARATION:
+I hereby declare that all information furnished above is accurate to the best of my knowledge.
+Signature: Rahul Kumar
+Date: 24-August-2026
+================================================================================

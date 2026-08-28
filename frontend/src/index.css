@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #0B0F14;
+    color: #E6EDF3;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  }
+}
+
+/* Custom SOC styling rules */
+.bg-soc-dark { background-color: #0B0F14; }
+.bg-soc-card { background-color: #151B23; }
+.bg-soc-secondary { background-color: #111827; }
+.border-soc { border-color: #263241; }
+.text-soc-muted { color: #8B949E; }
+.text-soc-primary { color: #E6EDF3; }
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0F14;
+}
+::-webkit-scrollbar-thumb {
+  background: #263241;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38495e;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.9; }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s infinite ease-in-out;
+}
